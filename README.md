@@ -1,2 +1,2 @@
 # study
-Studying Repository
+in the stu cooking things up
